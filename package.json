@@ -10,8 +10,8 @@
     "vendor": "node tools/vendor.mjs"
   },
   "dependencies": {
-    "dompurify": "3.4.7",
-    "marked": "18.0.4"
+    "dompurify": "3.5.1",
+    "marked": "18.4.0"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
